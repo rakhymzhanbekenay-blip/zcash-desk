@@ -1,0 +1,14 @@
+{
+  "name": "zcash-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zcash payment reconciliation and merchant receipt prototype",
+  "type": "commonjs",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.js && node tour.js",
+    "start": "node server.js",
+    "test": "node --test test.js",
+    "replay": "node replay.js"
+  }
+}
